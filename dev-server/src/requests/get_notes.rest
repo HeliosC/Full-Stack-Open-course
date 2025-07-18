@@ -1,0 +1,13 @@
+### Get all blogs ###
+GET http://localhost:3001/api/blogs
+
+### Add a Blog ###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+    "title": "Le pb à 3 corps",
+    "author": "Cixin",
+    "url": "cixin.zh",
+    "likes": 42
+}
